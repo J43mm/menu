@@ -1,0 +1,66 @@
+body {
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+}
+
+.border {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1000px solid black;
+    height: 250px;
+    width: 190px;
+    padding: 0;
+    position: absolute;
+    
+    
+}
+.color {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgb(4, 116, 245), rgb(131, 241, 4), rgb(255, 0, 212), rgb(52, 211, 12));
+    height: 450px;
+    width: 450px;
+    border-radius: 100%;
+    animation: rotar 1s linear infinite ;
+    
+   
+    
+}
+.card {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(0, 0, 0);
+    height: 243px;
+    width: 183px;
+    margin: 0px 0px ;
+    border-radius: 5px;
+    color: rgb(255, 255, 255);
+    animation: norotar 1s linear infinite ;
+}
+
+@keyframes rotar {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+@keyframes norotar {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(0deg);
+    }
+}

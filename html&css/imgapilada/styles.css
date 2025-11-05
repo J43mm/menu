@@ -1,0 +1,90 @@
+body {
+    font-family: sans-serif;
+    background: aquamarine;
+}
+h2 {
+    text-align: center;
+    font-family:sans-serif;
+    color:rgb(255, 255, 255);
+    text-shadow: 1px 1px 4px rgb(0, 0, 0)  ;
+    margin-top: 50px;
+}
+
+.img-container{
+    display: flex;
+    height: 80vh;
+    justify-content: center;
+    align-items: center;
+    
+   
+
+}
+
+.img-container .imagen{
+    position: relative;
+    margin-right: -20px;
+    display: inline-flex;
+    flex-direction: column;
+
+}
+
+.img-container .imagen img {
+    width: 250px;
+    height: 250px;
+    transition: transform 0.32s ease-in-out;
+}
+.img-container .imagen .nombre {
+    position: absolute;
+    background: rgba(0, 0, 0, 0.822);
+    border-radius: 5px;
+    color: rgb(255, 255, 255);
+    display: none;
+    min-height: 20px;
+    width: 150px;
+    top: -65px;
+    right: 35px;
+    
+    padding: 10px 15px;
+    
+}
+
+.img-container .imagen .nombre .text {
+    display: inline-block;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    margin: 0 auto;
+    width: 150px;
+    text-align: center;
+    box-sizing: border-box;
+
+}
+.img-container .imagen:hover .nombre{
+    display: inline-block;
+    transform: translateY(-15px);
+}
+.img-container .imagen .nombre::before {
+    content: "";
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    left: 40%;
+    bottom: -20px;
+    border-top: 10px solid rgba(3, 97, 238, 0.733);
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+}
+ 
+.img-container .imagen:hover img{
+    transform: translateY(-20px);
+    z-index: 2;
+}
+
+@media (max-width : 600px){
+    .img-container{
+        flex-direction: column;
+        margin-left: -20px;
+        height: 230vh ;   
+     }
+}
